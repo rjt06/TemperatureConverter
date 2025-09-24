@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 10px;
+}
+
+body {
+  display: grid;
+  place-content: center;
+  margin: 0;
+  min-height: 100vh;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background: linear-gradient(to left bottom, lightgreen, lightblue);
+  color: darkcyan;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background: rgba(255, 255, 255, .3);
+  padding: 3rem;
+  min-width: 36rem;
+  box-shadow: 0 0.6rem 1.2rem rgba(0, 0, 0, .3);
+  border-radius: 1.6rem;
+}
+
+.heading {
+  font-size: 2.6rem;
+  margin: 0 0 2rem 0;
+}
+
+.temp-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 90%;
+  height: 4rem;
+  font-weight: 700;
+  font-size: 1.6rem;
+}
+
+input {
+  color: darkcyan;
+  width: 16rem;
+  padding: 0.6rem;
+  background-color: rgba(144, 238, 144, 0.36);
+  border: none;
+  outline: none;
+  border-radius: 0.6rem;
+}
+
+input::placeholder {
+  color: darkcyan;
+}
+
+@media(min-width: 0px) and (max-width: 460px) {
+  html {
+    font-size: 10.6px;
+  }
+
+  body {
+    place-content: start center;
+  }
+
+  .container {
+    height: 34rem;
+    margin-top: 2rem;
+  }
+
+  .temp-container {
+    margin-bottom: 4rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    font-size: 2rem;
+  }
+
+  input {
+    width: 100%;
+    padding: 1rem;
+    font-size: 1.6rem;
+  }
+}
